@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "es2020",             // Versión de JS a generar
+    "module": "commonjs",           // Módulo compatible con Node
+    "rootDir": "./src",             // Código fuente
+    "outDir": "./dist",             // Carpeta de salida
+    "esModuleInterop": true,
+    "moduleResolution": "node",
+    "types": ["node"],              // Soporte para APIs de Node.js
+    "strict": true,
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*"]
+}
